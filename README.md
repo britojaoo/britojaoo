@@ -1,12 +1,13 @@
-<p align="center"> <img src="assets/Disc.gif" width="150"/> </p>
+<p align="center">
+  <img src="assets/Disc.gif" width="150"/>
+</p>
 
 <!-- Social Media -->
 <p align="center">
-  
   <a href="www.linkedin.com/in/joaovsbrito" target="_blank">
     <img src="assets/in.jfif" width="40"/>
   </a>
-  
+
   <!--
   <a href="https://www.instagram.com/ojaobrito/" target="_blank">
     <img src="assets/Insta.jfif" width="40"/>
@@ -24,38 +25,48 @@
 -->
 
 <div align="center">
-<!-- Followers -->
-<a href="https://github.com/britojaoo?tab=followers" target="_blank">
-  <img alt="Followers" title="Follow me on GitHub" src="https://img.shields.io/github/followers/britojaoo?style=for-the-badge&label=Followers&color=000000&logo=github" /></a>
 
-<!-- Profile Views -->
-<a href="https://github.com/britojaoo" target="_blank">
-  <img src="https://komarev.com/ghpvc/?username=britojaoo&label=Profile%20views&color=000000&style=for-the-badge&logo=github&logoColor=white" alt="Profile Views Badge" /></a>
+  <!-- Followers -->
+  <a href="https://github.com/britojaoo?tab=followers" target="_blank">
+    <img alt="Followers" title="Follow me on GitHub" src="https://img.shields.io/github/followers/britojaoo?style=for-the-badge&label=Followers&color=000000&logo=github" />
+  </a>
+
+  <!-- Profile Views -->
+  <a href="https://github.com/britojaoo" target="_blank">
+    <img src="https://komarev.com/ghpvc/?username=britojaoo&label=Profile%20views&color=000000&style=for-the-badge&logo=github&logoColor=white" alt="Profile Views Badge" />
+  </a>
+
 </div>
 
 <hr>
 
 <!-- About me -->
-<img src="assets/bepop.gif" width="290" align="right" />
+<img src="assets/bepop.gif" width="340" align="right" />
 
-<p align="left" >
-  Technology has always been more than tools to me — it’s a way to <br> 
+<br>
+
+<p align="left">
+  Technology has always been more than tools to me — it’s a way to <br>
   improve the world around us.
   I build systems meant to last, guided by <br>
-  structure, intention, and long-term vision.<br><br> 
+  structure, intention, and long-term vision.<br><br>
+
   But before the systems, there’s the person behind them.<br><br>
-  I’m João — a builder by 
-  nature, driven by curiosity and shaped by discipline.<br> 
-  I value clarity over noise, depth over surface, and consistency over intensity.<br> 
-  I’m not motivated by trends or hype, but by the quiet satisfaction of designing<br> 
+
+  I’m João — a builder by
+  nature, driven by curiosity and shaped by discipline.<br>
+  I value clarity over noise, depth over surface, and consistency over intensity.<br>
+  I’m not motivated by trends or hype, but by the quiet satisfaction of designing<br>
   something that works<br>
-  — and keeps working.<br> 
+  — and keeps working.<br>
+
   Outside of code, I’m someone who believes in growth through structure, in thinking<br>
-  long-term, and in acting with intention.<br> 
-  I see technology as responsibility as much as opportunity.<br><br>  
-  <b> Systems over shortcuts. <br> 
-  <b> Architecture over hype. <br> 
-  <b> Building with purpose.  <br> 
+  long-term, and in acting with intention.<br>
+  I see technology as responsibility as much as opportunity.<br><br>
+
+  <b> Systems over shortcuts. <br>
+  <b> Architecture over hype. <br>
+  <b> Building with purpose. <br>
 </p>
 
 <br>
@@ -64,33 +75,33 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/FastAPI-000000?style=for-the-badge&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=white" />
-<img src="https://img.shields.io/badge/Vite-000000?style=for-the-badge&logo=vite&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white" />
-<img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css&logoColor=white" />
-<img src="https://img.shields.io/badge/Electron-000000?style=for-the-badge&logo=electron&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/SQLite-000000?style=for-the-badge&logo=sqlite&logoColor=white" />
-<img src="https://img.shields.io/badge/OpenAI-000000?style=for-the-badge&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
-<img src="https://img.shields.io/badge/Hugging%20Face-000000?style=for-the-badge&logo=huggingface&logoColor=white" />
-<img src="https://img.shields.io/badge/Unreal%20Engine-000000?style=for-the-badge&logo=unrealengine&logoColor=white" />
-<img src="https://img.shields.io/badge/Blender-000000?style=for-the-badge&logo=blender&logoColor=white" />
-<img src="https://img.shields.io/badge/C++-000000?style=for-the-badge&logo=cplusplus&logoColor=white" />
-<img src="https://img.shields.io/badge/Raspberry%20Pi-000000?style=for-the-badge&logo=raspberrypi&logoColor=white" />
-<img src="https://img.shields.io/badge/Arduino-000000?style=for-the-badge&logo=arduino&logoColor=white" />
-<img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-000000?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vite-000000?style=for-the-badge&logo=vite&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css&logoColor=white" />
+  <img src="https://img.shields.io/badge/Electron-000000?style=for-the-badge&logo=electron&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLite-000000?style=for-the-badge&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenAI-000000?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-000000?style=for-the-badge&logo=huggingface&logoColor=white" />
+  <img src="https://img.shields.io/badge/Unreal%20Engine-000000?style=for-the-badge&logo=unrealengine&logoColor=white" />
+  <img src="https://img.shields.io/badge/Blender-000000?style=for-the-badge&logo=blender&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-000000?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Raspberry%20Pi-000000?style=for-the-badge&logo=raspberrypi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Arduino-000000?style=for-the-badge&logo=arduino&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=white" />
 
-<br><br>
+  <br><br>
 
-</div>  -->
-
+</div>
+-->
 
 <!-- Projects -->
 <h2 align="center">Projects</h2>
@@ -101,22 +112,25 @@
       <img src="assets/PomodorLogo.png" width="70" />
     </td>
     <td valign="middle">
-      <h3>Pomodor</h3>
+      <h3>pomodor.</h3>
     </td>
   </tr>
   <tr>
     <td colspan="2">
-      Pomodor is a minimalist desktop productivity app
+      pomodor. is a minimalist desktop productivity app
       designed to improve focus, manage work sessions,
       and track daily progress using the Pomodoro Technique.
-      <br><br>
-<img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=white" />
-<img src="https://img.shields.io/badge/Electron-000000?style=for-the-badge&logo=electron&logoColor=white" />
-<img src="https://img.shields.io/badge/Vite-000000?style=for-the-badge&logo=vite&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white" />
-<img src="https://img.shields.io/badge/Styled%20Components-000000?style=for-the-badge&logo=styledcomponents&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white" />
+
+  <br>
+  <br>
+  
+  <img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=white" />
+      <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white" />
+      <img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css&logoColor=white" />
+      <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white" />
+      <img src="https://img.shields.io/badge/Electron-000000?style=for-the-badge&logo=electron&logoColor=white" />
+      <img src="https://img.shields.io/badge/Vite-000000?style=for-the-badge&logo=vite&logoColor=white" />    
+      <img src="https://img.shields.io/badge/Styled%20Components-000000?style=for-the-badge&logo=styledcomponents&logoColor=white" />
     </td>
   </tr>
 </table>
@@ -131,4 +145,3 @@
     🇧🇷
   </sub>
 </p>
-
