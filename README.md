@@ -5,6 +5,8 @@
   <a href="www.linkedin.com/in/joaovsbrito" target="_blank">
     <img src="assets/in.jfif" width="40"/>
   </a>
+  
+  <!--
   <a href="https://www.instagram.com/ojaobrito/" target="_blank">
     <img src="assets/Insta.jfif" width="40"/>
   </a>
@@ -18,6 +20,7 @@
     <img src="assets/Spotfy.jfif" width="40"/>
   </a>
 </p>
+-->
 
 <div align="center">
 <!-- Followers -->
@@ -28,8 +31,6 @@
 <a href="https://github.com/britojaoo" target="_blank">
   <img src="https://komarev.com/ghpvc/?username=britojaoo&label=Profile%20views&color=000000&style=for-the-badge&logo=github&logoColor=white" alt="Profile Views Badge" /></a>
 </div>
-
-<h2 align="center"> <b>Hi</b> </h2>
 
 <!-- About me -->
 <img src="assets/bepop.gif" width="250" align="right" />
@@ -94,18 +95,25 @@
 <table width="100%">
   <tr>
     <td width="90" align="center" valign="middle">
-  <img src="assets/ReputlyStarLogo.svg" width="70" />
+      <img src="assets/PomodorLogo.png" width="70" />
     </td>
     <td valign="middle">
-      <h3>Reputly</h3>
+      <h3>Pomodor</h3>
     </td>
   </tr>
   <tr>
     <td colspan="2">
-      Reputly is a reputation management platform
-      that helps businesses manage customer reviews,
-      strengthen their online presence, and build
-      lasting relationships with their customers.
+      Pomodor is a minimalist desktop productivity app
+      designed to improve focus, manage work sessions,
+      and track daily progress using the Pomodoro Technique.
+      <br><br>
+<img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=white" />
+<img src="https://img.shields.io/badge/Electron-000000?style=for-the-badge&logo=electron&logoColor=white" />
+<img src="https://img.shields.io/badge/Vite-000000?style=for-the-badge&logo=vite&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white" />
+<img src="https://img.shields.io/badge/Styled%20Components-000000?style=for-the-badge&logo=styledcomponents&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css&logoColor=white" />
+<img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white" />
     </td>
   </tr>
 </table>
