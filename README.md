@@ -43,6 +43,8 @@
 <!-- About me -->
 <img src="assets/bepop.gif" width="350" align="right" />
 
+<br>
+
 <p align="left">
   Technology has always been more than tools to me — it’s a way to <br>
   improve the world around us.
