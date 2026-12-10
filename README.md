@@ -41,7 +41,7 @@
 <hr>
 
 <!-- About me -->
-<img src="assets/bepop.gif" width="350" align="right" />
+<img src="assets/bepop.gif" width="330" align="right" />
 
 <br>
 
