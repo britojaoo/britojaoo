@@ -2,9 +2,12 @@
 
 <!-- Social Media -->
 <p align="center">
+  
   <a href="www.linkedin.com/in/joaovsbrito" target="_blank">
     <img src="assets/in.jfif" width="40"/>
   </a>
+  
+  <!--
   <a href="https://www.instagram.com/ojaobrito/" target="_blank">
     <img src="assets/Insta.jfif" width="40"/>
   </a>
@@ -18,6 +21,7 @@
     <img src="assets/Spotfy.jfif" width="40"/>
   </a>
 </p>
+-->
 
 <div align="center">
 <!-- Followers -->
@@ -29,10 +33,10 @@
   <img src="https://komarev.com/ghpvc/?username=britojaoo&label=Profile%20views&color=000000&style=for-the-badge&logo=github&logoColor=white" alt="Profile Views Badge" /></a>
 </div>
 
-<h2 align="center"> <b>Hi</b> </h2>
+<hr>
 
 <!-- About me -->
-<img src="assets/bepop.gif" width="250" align="right" />
+<img src="assets/bepop.gif" width="290" align="right" />
 
 <p align="left" >
   Technology has always been more than tools to me — it’s a way to <br> 
@@ -56,7 +60,8 @@
 
 <br>
 
-<!-- Tech Stack -->
+<!-- Tech Stack
+
 <div align="center">
 
 <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white" />
@@ -69,42 +74,54 @@
 <img src="https://img.shields.io/badge/Electron-000000?style=for-the-badge&logo=electron&logoColor=white" />
 <img src="https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=white" />
 <img src="https://img.shields.io/badge/SQLite-000000?style=for-the-badge&logo=sqlite&logoColor=white" />
-
 <img src="https://img.shields.io/badge/OpenAI-000000?style=for-the-badge&logo=openai&logoColor=white" />
 <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
 <img src="https://img.shields.io/badge/Hugging%20Face-000000?style=for-the-badge&logo=huggingface&logoColor=white" />
-
 <img src="https://img.shields.io/badge/Unreal%20Engine-000000?style=for-the-badge&logo=unrealengine&logoColor=white" />
 <img src="https://img.shields.io/badge/Blender-000000?style=for-the-badge&logo=blender&logoColor=white" />
 <img src="https://img.shields.io/badge/C++-000000?style=for-the-badge&logo=cplusplus&logoColor=white" />
-
 <img src="https://img.shields.io/badge/Raspberry%20Pi-000000?style=for-the-badge&logo=raspberrypi&logoColor=white" />
 <img src="https://img.shields.io/badge/Arduino-000000?style=for-the-badge&logo=arduino&logoColor=white" />
 <img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white" />
-
 <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white" />
 <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
 <img src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=white" />
 
 <br><br>
 
-
-
-</div>
+</div>  -->
 
 
 <!-- Projects -->
-<h2 align="center">  Self-directed projects </h2>
-<p></p>
+<h2 align="center">Projects</h2>
 
-<p align="left">
-  Loading...
-</p>
+<table width="100%">
+  <tr>
+    <td width="90" align="center" valign="middle">
+      <img src="assets/PomodorLogo.png" width="70" />
+    </td>
+    <td valign="middle">
+      <h3>Pomodor</h3>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      Pomodor is a minimalist desktop productivity app
+      designed to improve focus, manage work sessions,
+      and track daily progress using the Pomodoro Technique.
+      <br><br>
+<img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=white" />
+<img src="https://img.shields.io/badge/Electron-000000?style=for-the-badge&logo=electron&logoColor=white" />
+<img src="https://img.shields.io/badge/Vite-000000?style=for-the-badge&logo=vite&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white" />
+<img src="https://img.shields.io/badge/Styled%20Components-000000?style=for-the-badge&logo=styledcomponents&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css&logoColor=white" />
+<img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white" />
+    </td>
+  </tr>
+</table>
 
-<!-- Footer -->
-<br>
-
-<br>
+<hr>
 
 <p align="center">
   <sub>
